@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rick &amp; Morty - Explorador de Personajes</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Rick &amp; Morty</h1>
+  <p>Explorador de personajes usando la API de rickandmortyapi.com</p>
+</header>
+
+<main>
+  <section class="panel">
+    <button id="getAllBtn" type="button">Obtener todos los personajes</button>
+
+    <hr>
+
+    <form id="filterForm">
+      <div class="field">
+        <label for="name">Nombre</label>
+        <input type="text" id="name" name="name" placeholder="ej. Rick Sanchez">
+      </div>
+      <div class="field">
+        <label for="status">Estado</label>
+        <input type="text" id="status" name="status" placeholder="alive / dead / unknown">
+      </div>
+      <div class="field">
+        <label for="species">Especie</label>
+        <input type="text" id="species" name="species" placeholder="ej. Human">
+      </div>
+      <div class="field">
+        <label for="type">Tipo</label>
+        <input type="text" id="type" name="type" placeholder="ej. Genetic experiment">
+      </div>
+      <div class="field">
+        <label for="gender">Género</label>
+        <input type="text" id="gender" name="gender" placeholder="female / male / genderless / unknown">
+      </div>
+      <button type="submit">Buscar con filtros</button>
+    </form>
+  </section>
+
+  <section class="results">
+    <p id="statusMessage" hidden></p>
+    <p id="resultsMeta" hidden></p>
+    <div id="resultsGrid" class="results-grid"></div>
+    <button id="loadMoreBtn" type="button" hidden>Cargar más personajes</button>
+  </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
